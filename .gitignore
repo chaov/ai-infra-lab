@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+secrets/
+.ssh/
+.aws/
+id_rsa*
+id_ed25519*
+.netrc
+.npmrc
+.pypirc
+
+# Models and downloads
+models/
+checkpoints/
+downloads/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Build outputs
+build/
+dist/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Large profiling and local artifacts
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.cache/
+artifacts/
+
+# Local upstream clones
+upstream/
+third_party/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
